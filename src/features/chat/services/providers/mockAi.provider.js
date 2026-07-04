@@ -152,12 +152,20 @@ export const mockAiProvider = {
           projectName: prompt.toLowerCase().includes('todo')
             ? 'Todo App'
             : 'Generated App',
-          files: [
-            { path: 'src/App.jsx', language: 'javascript' },
-            { path: 'src/components/TodoList.jsx', language: 'javascript' },
-            { path: 'src/hooks/useTodos.js', language: 'javascript' },
-            { path: 'src/index.css', language: 'css' },
-          ],
+          files: prompt.toLowerCase().includes('todo')
+            ? [
+                { path: 'src/App.jsx', language: 'javascript' },
+                { path: 'src/components/TodoItem.jsx', language: 'javascript' },
+                { path: 'src/components/TodoList.jsx', language: 'javascript' },
+                { path: 'src/hooks/useTodos.js', language: 'javascript' },
+                { path: 'src/styles/App.css', language: 'css' },
+                { path: 'package.json', language: 'json' },
+              ]
+            : [
+                { path: 'src/App.jsx', language: 'javascript' },
+                { path: 'src/index.css', language: 'css' },
+                { path: 'README.md', language: 'markdown' },
+              ],
         },
       }
 
