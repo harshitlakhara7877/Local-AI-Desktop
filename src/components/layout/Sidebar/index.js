@@ -1,0 +1,6 @@
+export { Sidebar } from './Sidebar.jsx'
+export { SidebarLogo } from './SidebarLogo.jsx'
+export { SidebarNavItem } from './SidebarNavItem.jsx'
+export { SidebarSearch } from './SidebarSearch.jsx'
+export { SidebarProjectList } from './SidebarProjectList.jsx'
+export { SidebarFooter } from './SidebarFooter.jsx'
